@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "total_lots": 1,
+    "final_pnl": -1.0,
+    "best_pnl": 0.0,
+    "worst_pnl": -1.0,
+    "max_exposure": 1
+  },
+  "trades": [
+    {
+      "timestamp": 1544198051052412995,
+      "side": "Sell",
+      "price": 10849.0,
+      "inventory_after": -1,
+      "total_pnl_at_trade": -1.0
+    },
+    {
+      "timestamp": 1544198051052412995,
+      "side": "Flatten",
+      "price": 10850.0,
+      "inventory_after": 0,
+      "total_pnl_at_trade": -1.0
+    }
+  ]
+}
